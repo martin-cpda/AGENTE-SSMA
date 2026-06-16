@@ -1,0 +1,14 @@
+*.js
+!jest.config.js
+*.d.ts
+node_modules
+
+# CDK asset staging directory
+.cdk.staging
+cdk.out
+
+# Lambda layer generada con pip (regenerable: ver README)
+layers/boto3/python/
+
+# Carpeta de capa corrupta por OneDrive, renombrada para reemplazo (borrar tras reiniciar)
+layers/boto3_broken_DELETE_ME/

@@ -1,0 +1,1 @@
+Fixture vacio para tests de sintesis. La capa real se genera con pip (ver README).
